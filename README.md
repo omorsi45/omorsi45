@@ -31,5 +31,6 @@ I build applied ML and LLM systems: evaluation pipelines, agent reliability tool
 
 ## Backend and data engineering
 
+- **[RunbookOS](https://github.com/omorsi45/runbookos)**: Policy-governed incident diagnosis and remediation for Kubernetes.
 - **[Distributed Task API](https://github.com/omorsi45/distributed-task-api)**: Java 21 / Spring Boot task API that survives duplicate writes and concurrent updates. Idempotency keys, optimistic locking, Flyway, Testcontainers, Docker Compose.
 - **[WHOOP Data Export](https://github.com/omorsi45/whoop-data-export)**: Python tools for exporting WHOOP data through the OAuth 2.0 API to JSON and CSV, and analyzing sleep, recovery, strain, and workout trends.
