@@ -1,8 +1,12 @@
+<div align="center">
+
 # Omar Morsi
 
-GenAI Developer at Ericsson. Computer Science at Concordia University.
+**GenAI Developer at Ericsson. Computer Science at Concordia University.**
 
 I build applied ML and LLM systems: evaluation pipelines, agent reliability tooling, and production-oriented AI APIs. At Ericsson I work on generative AI engineering and AI-enabled software workflows.
+
+</div>
 
 ---
 
