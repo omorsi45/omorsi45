@@ -14,7 +14,7 @@ I build applied ML and LLM systems: evaluation pipelines, agent reliability tool
 
 ## LLM inference and infrastructure
 
-- **InferLane** (private): Multi-tenant LLM inference gateway in Go with token-cost-weighted fair queueing, deadline-aware admission, adaptive backend concurrency, circuit breakers, and reproducible benchmarks.
+- **[InferLane](https://github.com/omorsi45/inferlane)**: Multi-tenant LLM inference gateway in Go with token-cost-weighted fair queueing, deadline-aware admission, adaptive backend concurrency, circuit breakers, and reproducible benchmarks.
 - **[RouteForge](https://github.com/omorsi45/RouteForge)**: OpenAI-compatible LLM gateway in Go with calibrated success prediction, statistically certified routing thresholds, explainable model selection, and cost-aware routing benchmarks.
 - **[RoutePilot](https://github.com/omorsi45/routepilot)**: Quality-constrained, SLO-aware LLM routing gateway in Go. Selects models under latency, budget, and capability constraints using offline-trained success predictors, with provider failover and offline policy replay.
 
