@@ -16,14 +16,11 @@ I build applied ML and LLM systems: evaluation pipelines, agent reliability tool
 - **[Twinwright](https://github.com/omorsi45/twinwright)**: Executable digital twins for testing autonomous agents before they touch production. Stateful tools, durable execution, deterministic evaluation, fault injection, replay, checkpointing, counterfactual forks, and OpenTelemetry traces.
 - **[Evolve Skills](https://github.com/omorsi45/evolve-skills)**: Open-source skill evolution system inspired by Google's WikiSkill research. Real execution traces feed a persistent wiki, which produces targeted `SKILL.md` proposals gated by human approval and benchmarks.
 
-## LLM inference and infrastructure
+## LLM evaluation, inference and infrastructure
 
 - **[InferLane](https://github.com/omorsi45/inferlane)**: Multi-tenant LLM inference gateway in Go with token-cost-weighted fair queueing, deadline-aware admission, adaptive backend concurrency, circuit breakers, and reproducible benchmarks.
 - **[RouteForge](https://github.com/omorsi45/RouteForge)**: OpenAI-compatible LLM gateway in Go with calibrated success prediction, statistically certified routing thresholds, explainable model selection, and cost-aware routing benchmarks.
 - **[RoutePilot](https://github.com/omorsi45/routepilot)**: Quality-constrained, SLO-aware LLM routing gateway in Go. Selects models under latency, budget, and capability constraints using offline-trained success predictors, with provider failover and offline policy replay.
-
-## LLM evaluation
-
 - **[HalluciScope](https://github.com/omorsi45/HalluciScope)**: Detects RAG answers that look right but are not grounded in the source. Claim-level ensemble of NLI, self-consistency, and semantic similarity, with a per-claim hallucination score and HaluEval ablation. FastAPI, React, FAISS, Ollama.
 
 ## Applied machine learning
